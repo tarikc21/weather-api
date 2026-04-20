@@ -1,10 +1,10 @@
-# 🌦️ Weather API (C#)
+#  Weather API (C#)
 
 Simple ASP.NET Core Web API that fetches real-time weather data from OpenWeather API.
 
 ---
 
-## 🚀 Features
+##  Features
 
 * Get current weather by city
 * Uses HttpClient
@@ -13,7 +13,7 @@ Simple ASP.NET Core Web API that fetches real-time weather data from OpenWeather
 
 ---
 
-## 📡 Endpoint
+##  Endpoint
 
 GET /api/weather/{city}
 
@@ -25,7 +25,7 @@ GET /api/weather/{city}
 
 ---
 
-## 🧪 Example Response
+##  Example Response
 
 ```json
 {
@@ -37,7 +37,7 @@ GET /api/weather/{city}
 
 ---
 
-## ⚙️ Technologies
+##  Technologies
 
 * ASP.NET Core
 * C#
@@ -45,7 +45,7 @@ GET /api/weather/{city}
 
 ---
 
-## 📌 Notes
+##  Notes
 
 * API key is required (not included in repo)
 * You can get a free API key from https://openweathermap.org/
